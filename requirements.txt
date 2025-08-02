@@ -1,0 +1,8 @@
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+llama-cpp-python==0.2.48  # Optional if using Ollama
+streamlit==1.29.0
+PyMuPDF==1.23.3
+numpy>=1.21
+requests==2.31.0          # Required if using Ollama
+# Optional dependencies for Ollama
